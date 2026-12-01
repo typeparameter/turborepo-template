@@ -9,7 +9,7 @@
     "typecheck": "tsc -p tsconfig.json"
   },
   "devDependencies": {
-    "@types/node": "^24.0.0",
+    "@types/node": "^26.0.0",
     "oxfmt": "^0.79.0",
     "oxlint": "^1.81.0",
     "oxlint-tsgolint": "~7.0.2001",
@@ -24,7 +24,7 @@
     },
     "runtime": {
       "name": "node",
-      "version": "^24.0.0",
+      "version": "^26.0.0",
       "onFail": "warn"
     }
   }
