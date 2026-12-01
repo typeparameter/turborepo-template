@@ -9,8 +9,8 @@ Included tooling:
 
 ## Prerequisites
 
-- [Node.js] 24+
-- [pnpm] 10+
+- [Node.js] 26
+- [pnpm] 12
 
 ## Tasks
 
