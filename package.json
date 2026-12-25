@@ -10,11 +10,11 @@
   },
   "devDependencies": {
     "@types/node": "^26.0.0",
-    "oxfmt": "^0.82.0",
+    "oxfmt": "^0.83.0",
     "oxlint": "^1.81.0",
-    "oxlint-tsgolint": "~7.0.2001",
+    "oxlint-tsgolint": "~7.1.2000",
     "turbo": "^2.10.12",
-    "typescript": "~7.0.2"
+    "typescript": "~7.1.2"
   },
   "devEngines": {
     "packageManager": {
